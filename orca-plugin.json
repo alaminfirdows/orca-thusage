@@ -1,0 +1,43 @@
+{
+  "manifestVersion": 2,
+  "id": "thusage",
+  "name": "Thusage",
+  "version": "0.1.0",
+  "description": "Shows Agent Pass usage and reset time in the status bar.",
+  "author": {
+    "name": "Al-Amin Firdows",
+    "url": "https://github.com/alaminfirdows"
+  },
+  "repository": "https://github.com/alaminfirdows/orca-thusage",
+  "license": "MIT",
+  "homepage": "https://github.com/alaminfirdows/orca-thusage",
+  "engines": {
+    "orca": ">=1.4.300"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "commands": [
+      {
+        "id": "refresh",
+        "title": "Thusage: Refresh"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "usage",
+        "text": "⚓ …",
+        "tooltip": "Agent Pass usage",
+        "alignment": "right"
+      },
+      {
+        "id": "reload",
+        "icon": "refresh",
+        "tooltip": "Refresh usage",
+        "alignment": "right",
+        "command": "refresh"
+      }
+    ]
+  }
+}
