@@ -46,6 +46,10 @@ The plugin looks for `TOKENHARBOR_API_KEY` in this order:
 Restart the plugin after adding the key: `orca plugin restart local.thusage`
 (use the key shown by `orca plugin list` if installed from Git).
 
+## Shell aliases
+
+The same key powers terminal helpers: `thusage` (usage + reset time), `thmodels` (models your pass covers) and `cct` (Claude Code via Tokenharbor). Setup and env-variable management: [docs/SHELL.md](docs/SHELL.md). Script: [`shell/tokenharbor.zsh`](shell/tokenharbor.zsh).
+
 ## Security and privacy
 
 This is a `trusted-worker` plugin: it runs Node.js on your machine with your user access. That is needed to call the API and read `~/.zshrc`. What it actually does:
